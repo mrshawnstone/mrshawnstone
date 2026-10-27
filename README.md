@@ -12,6 +12,6 @@
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-- Currently learning: Django and AJAX
-- Currently working for: TEKsystems
-- Fun fact: I'd rather be a MUA than a coder.
+- 🌱 Currently learning: Django and AJAX
+- 🔭 Currently working for: TEKsystems
+- 💄 Fun fact: I'd rather be a makeup artist than a developer.
